@@ -1,8 +1,14 @@
-// Drowned Avenue, a fishing game for make.fun's best-fishing-game bounty (Node 22, standard library only).
-// The game is game/: plain static files (index.html and ES modules, canvas-painted art, synthesised
-// sound, no library, no network). This program hands it in: it copies game/ and screenshots/ to
-// /output and writes /output/dossier.json with the vendored make.fun library.
-//   MAKEFUN_OUTPUT_DIR=out node main.ts
+// Drowned Avenue: rooftop fishing in a city flooded to the third floor. Entry for make.fun's
+// best-fishing-game-20261213-1200 bounty; this hand-in program is Node 22, standard library only.
+//
+// The game is game/: index.html and ES modules under game/src (one job per file: fishing.js holds
+// the cast, bite and reel rules, scene.js the sky, city and water, ledger.js the day's ledger and
+// the tackle shop), canvas-painted art, synthesised sound, no library and no network request.
+// screenshots/ are real renders of the seeded ?shot=fight|card|ledger|bite scenes, the fight first.
+//
+// This program copies game/ and screenshots/ to /output (MAKEFUN_OUTPUT_DIR outside the grader) and
+// writes /output/dossier.json with the kit's unchanged vendor/makefun-game.ts. Two runs write the
+// same bytes:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
