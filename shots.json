@@ -1,0 +1,6 @@
+[
+  { "name": "1-fight.jpg", "query": "?shot=fight&seed=3", "wait": 3000 },
+  { "name": "2-catch.jpg", "query": "?shot=card&seed=3", "wait": 3000 },
+  { "name": "3-ledger.jpg", "query": "?shot=ledger&seed=3", "wait": 3000 },
+  { "name": "4-bite.jpg", "query": "?shot=bite&seed=3", "wait": 3000 }
+]
